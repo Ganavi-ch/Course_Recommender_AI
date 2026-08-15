@@ -17,7 +17,7 @@ Requires Python 3.10+.
 
 ```bash
 python -m venv .venv
-.venv\\Scripts\\activate          # Windows PowerShell
+.\\.venv\\Scripts\\Activate.ps1   # Windows PowerShell
 pip install -r requirements.txt
 ```
 
@@ -57,7 +57,7 @@ GitHub Pages cannot run Python, Streamlit, or safely store API keys, so do not u
 ```text
 app.py                 Agent logic and CLI
 streamlit_app.py       Optional web interface
-data/catalogue.json    Six courses with skill prerequisites
+data/catalogue.json    Eight courses with skill prerequisites
 data/profiles.json     Four sample student profiles
 sample_outputs/        Reproducible examples
 ```
