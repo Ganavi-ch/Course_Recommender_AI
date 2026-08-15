@@ -1,0 +1,22 @@
+{
+  "student": "Zoya",
+  "goal": "Learn machine learning.",
+  "known_skills": [
+    "Python",
+    "data literacy",
+    "SQL",
+    "statistics",
+    "pandas"
+  ],
+  "explanation_source": "Gemini",
+  "learning_path": [
+    {
+      "order": 1,
+      "course_id": "machine-learning",
+      "course": "Machine Learning Fundamentals",
+      "level": "Advanced",
+      "duration_weeks": 5,
+      "reason": "This course is the perfect next step for you, Zoya! It directly leverages your strong Python, statistics, and pandas skills to dive into building and evaluating predictive models, taking you straight toward your goal of learning machine learning."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[theme]
+base = "dark"
+primaryColor = "#47D9D4"
+backgroundColor = "#111B2D"
+secondaryBackgroundColor = "#263653"
+textColor = "#F3F6FF"
+linkColor = "#66E6E1"
+borderColor = "#405577"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'DM Serif Display':https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap"
+baseFontSize = 15
+baseRadius = "large"
+buttonRadius = "large"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#111B2D"
+secondaryBackgroundColor = "#263653"
+textColor = "#F3F6FF"
+borderColor = "#405577"
+primaryColor = "#47D9D4"

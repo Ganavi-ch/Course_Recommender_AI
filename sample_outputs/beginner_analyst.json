@@ -1,0 +1,34 @@
+{
+  "student": "Aarav",
+  "goal": "Become a junior data analyst.",
+  "known_skills": [
+    "spreadsheets"
+  ],
+  "explanation_source": "deterministic fallback",
+  "learning_path": [
+    {
+      "order": 1,
+      "course_id": "python-basics",
+      "course": "Python Foundations",
+      "level": "Beginner",
+      "duration_weeks": 3,
+      "reason": "Step 1: You already meet its prerequisites (none). It adds functions, python, variables, which supports your goal of Become a junior data analyst.."
+    },
+    {
+      "order": 2,
+      "course_id": "data-literacy",
+      "course": "Data Literacy and Spreadsheets",
+      "level": "Beginner",
+      "duration_weeks": 2,
+      "reason": "Step 2: You already meet its prerequisites (none). It adds data literacy, which supports your goal of Become a junior data analyst.."
+    },
+    {
+      "order": 3,
+      "course_id": "python-data",
+      "course": "Python Data Analysis",
+      "level": "Intermediate",
+      "duration_weeks": 4,
+      "reason": "Step 3: You already meet its prerequisites (Python, data literacy). It adds data visualization, pandas, which supports your goal of Become a junior data analyst.."
+    }
+  ]
+}

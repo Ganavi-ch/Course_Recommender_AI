@@ -1,0 +1,6 @@
+[
+  {"id":"beginner_analyst","name":"Aarav","background":"Commerce graduate transitioning into data analytics.","goal":"Become a junior data analyst.","known_skills":["spreadsheets"]},
+  {"id":"python_beginner","name":"Meera","background":"First-year engineering student.","goal":"Learn Python for data science.","known_skills":[]},
+  {"id":"career_switcher","name":"Kabir","background":"Operations professional with basic reporting experience.","goal":"Move into business intelligence and data analysis.","known_skills":["data literacy","spreadsheets"]},
+  {"id":"aspiring_ml","name":"Zoya","background":"Junior analyst who writes Python reports.","goal":"Learn machine learning.","known_skills":["Python","data literacy","SQL","statistics","pandas"]}
+]
